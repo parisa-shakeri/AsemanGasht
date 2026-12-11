@@ -1,0 +1,3 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>@yield('title', 'آسمان‌گشت')</title><link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">@stack('styles')</head>
+<body>@include('components.site-header')<main>@yield('content')</main>@include('components.site-footer')<script src="{{ asset('assets/js/app.js') }}"></script>@stack('scripts')</body></html>

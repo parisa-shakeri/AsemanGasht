@@ -1,0 +1,3 @@
+@extends('layouts.app')
+@section('title','درباره ما | آسمان‌گشت')
+@section('content')<div class="container page-title"><h1>درباره آسمان‌گشت</h1></div><section class="section container"><div class="card card-pad"><h2>سفر، تجربه‌ای فراتر از مقصد</h2><p class="muted" style="line-height:2.5">آسمان‌گشت با تمرکز بر تجربه رزرو ساده، طراحی شفاف و همراهی مسافر در مراحل برنامه‌ریزی سفر فعالیت می‌کند.</p><div class="features"><div class="feature"><h3>۱۰+</h3><p>سال تجربه</p></div><div class="feature"><h3>۵۰+</h3><p>مقصد گردشگری</p></div><div class="feature"><h3>۲۴/۷</h3><p>پشتیبانی</p></div><div class="feature"><h3>۱۰۰٪</h3><p>تجربه آنلاین</p></div></div></div></section>@endsection

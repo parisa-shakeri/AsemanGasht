@@ -1,0 +1,5 @@
+@extends('layouts.app')
+@section('title','تورهای گردشگری | آسمان‌گشت')
+@section('content')<div class="container page-title"><h1>تورهای گردشگری</h1><p>پیشنهادهای متنوع برای سفرهای خاطره‌انگیز</p></div><section class="section container"><div class="grid3">
+@foreach ([['استانبول','ترکیه','۳۲,۰۰۰,۰۰۰','photo-1524231757912-21f4fe3a7200'],['دبی','امارات','۴۱,۰۰۰,۰۰۰','photo-1512453979798-5ea266f8880c'],['پاریس','فرانسه','۵۶,۸۰۰,۰۰۰','photo-1502602898657-3e91760cbb34']] as $t)<article class="card"><div class="destination" style="background-image:url('https://images.unsplash.com/{{ $t[3] }}?auto=format&fit=crop&w=900&q=80')"><div><h3>تور {{ $t[0] }}</h3><p>{{ $t[1] }}</p></div></div><div class="destination-body"><span>شروع از <b class="price">{{ $t[2] }} تومان</b></span><a class="btn btn-light" href="{{ url('/tours/1') }}">جزئیات تور</a></div></article>@endforeach
+</div></section>@endsection

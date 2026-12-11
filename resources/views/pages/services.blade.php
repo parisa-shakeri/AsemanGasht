@@ -1,0 +1,3 @@
+@extends('layouts.app')
+@section('title','خدمات سفر | آسمان‌گشت')
+@section('content')<div class="container page-title"><h1>خدمات سفر</h1></div><section class="section container"><div class="grid3">@foreach (['رزرو پرواز','رزرو هتل','تورهای داخلی و خارجی','بیمه مسافرتی','خدمات ویزا','ترانسفر فرودگاهی'] as $service)<div class="card card-pad"><h3>✦ {{ $service }}</h3><p class="muted">خدمات متنوع برای راحت‌تر شدن برنامه سفر شما.</p><a class="btn btn-light" href="{{ url('/contact') }}">درخواست اطلاعات</a></div>@endforeach</div></section>@endsection
